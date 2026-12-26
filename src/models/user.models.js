@@ -25,7 +25,7 @@ const userSchema = Schema({
     },
     username: {
         type : String , 
-        require : true , 
+        required : true , 
         unique : true,   
         trim : true , 
         lowercase : true,
